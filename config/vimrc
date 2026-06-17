@@ -1,0 +1,10 @@
+source ~/.vim/plugins.vim
+
+set nocompatible
+syntax on
+filetype plugin indent on
+set number
+set tabstop=4 shiftwidth=4
+set expandtab
+set hlsearch incsearch
+set ignorecase smartcase
